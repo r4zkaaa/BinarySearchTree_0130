@@ -59,4 +59,12 @@ public:
 		}
 	}
 
+    // This function searches the current node of the specified mode
+    // as well as the current node of its parent
+
+    void search(string element, Node*& parent, Node*& currentNode)
+	{
+		currentNode = ROOT;
+		parent = NULL;
+
 	
